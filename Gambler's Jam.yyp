@@ -25,6 +25,7 @@
   "name":"Gambler's Jam",
   "resources":[
     {"id":{"name":"obj_crank","path":"objects/obj_crank/obj_crank.yy",},},
+    {"id":{"name":"obj_mao","path":"objects/obj_mao/obj_mao.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
@@ -33,6 +34,7 @@
     {"id":{"name":"spr_crank_ball","path":"sprites/spr_crank_ball/spr_crank_ball.yy",},},
     {"id":{"name":"spr_crank_lever","path":"sprites/spr_crank_lever/spr_crank_lever.yy",},},
     {"id":{"name":"spr_crank","path":"sprites/spr_crank/spr_crank.yy",},},
+    {"id":{"name":"spr_mao","path":"sprites/spr_mao/spr_mao.yy",},},
     {"id":{"name":"spr_placeholder","path":"sprites/spr_placeholder/spr_placeholder.yy",},},
     {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
   ],
