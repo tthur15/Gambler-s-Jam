@@ -24,8 +24,10 @@
   },
   "name":"Gambler's Jam",
   "resources":[
+    {"id":{"name":"obj_crank","path":"objects/obj_crank/obj_crank.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"id":{"name":"gameStart","path":"scripts/gameStart/gameStart.yy",},},
     {"id":{"name":"spr_Bg","path":"sprites/spr_Bg/spr_Bg.yy",},},
     {"id":{"name":"spr_crank_ball","path":"sprites/spr_crank_ball/spr_crank_ball.yy",},},
@@ -38,6 +40,7 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
