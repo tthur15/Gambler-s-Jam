@@ -8,17 +8,16 @@
  #region Movimentação
 	 var _horizontal = _right - _left;
 	 var _vertical = _down - _up;
-	 var _alvoX = 0;
-	 var _alvoY = 0;
  
 	 if(_horizontal != 0 or _vertical !=0){
 		 var _dir = point_direction(0, 0, _horizontal, _vertical);
-		 _alvoX = lengthdir_x(spd, _dir);
-		 _alvoY = lengthdir_y(spd, _dir);
+		 vel_x = lengthdir_x(spd, _dir);
+		 vel_y = lengthdir_y(spd, _dir);
 	 }
- 
-	vel_x = lerp(vel_x, _alvoX, 0.25);
-	vel_y = lerp(vel_y, _alvoY, 0.25);
+	 else{
+		 vel_x = 0;
+		 vel_y = 0;
+	 }
  
 	 x += vel_x;
 	 y += vel_y;
