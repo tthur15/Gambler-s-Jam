@@ -8,19 +8,17 @@
  #region Movimentação
 	 var _horizontal = _right - _left;
 	 var _vertical = _down - _up;
- 
+	var _velX = 0;
+	var _velY = 0;
+	
 	 if(_horizontal != 0 or _vertical !=0){
 		 var _dir = point_direction(0, 0, _horizontal, _vertical);
-		 vel_x = lengthdir_x(spd, _dir);
-		 vel_y = lengthdir_y(spd, _dir);
-	 }
-	 else{
-		 vel_x = 0;
-		 vel_y = 0;
+		 _velX = lengthdir_x(spd, _dir);
+		 _velY = lengthdir_y(spd, _dir);
 	 }
  
-	 x += vel_x;
-	 y += vel_y;
+	 x += _velX;
+	 y += _velY;
 	 
 	 if(_vertical > 0){
 		 image_index = 0;
