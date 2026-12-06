@@ -12,7 +12,7 @@
 	 var _velY = 0;
  
 	 if(_horizontal != 0 or _vertical !=0){
-		 var _dir = point_direction(0, 0, horizontal, vertical);
+		 var _dir = point_direction(0, 0, _horizontal, _vertical);
 		 _velX = lengthdir_x(spd, _dir);
 		 _velY = lengthdir_y(spd, _dir);
 	 }
