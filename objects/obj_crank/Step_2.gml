@@ -1,6 +1,3 @@
-_ballX = x + lengthdir_x(90,_ang)
-_ballY = y + lengthdir_y(90,_ang)
-
 var _hovering = (point_distance(mouse_x,mouse_y,_ballX,_ballY) <= 17)
 
 if (_hovering && mouse_check_button_pressed(mb_left)) {
@@ -18,3 +15,6 @@ if _hovering {
 if (_dragging) {
 	_ang = point_direction(x,y,mouse_x,mouse_y)
 }
+
+_ballX = x + lengthdir_x(90,_ang)
+_ballY = y + lengthdir_y(90,_ang)
