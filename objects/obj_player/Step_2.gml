@@ -7,4 +7,4 @@ var cam_y = y - (_camh/2);
 cam_x = clamp(cam_x, 0, room_width - _camw);
 cam_y = clamp(cam_y, 0, room_height - _camh);
 
-camera_set_view_pos(view_camera[0], round(cam_x), round(cam_y));
+camera_set_view_pos(view_camera[0], cam_x, cam_y);
