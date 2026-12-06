@@ -1,24 +1,22 @@
  #region CONTROLES
-	 right = keyboard_check(ord("D"));
-	 left = keyboard_check(ord("A"));
-	 up = keyboard_check(ord("W"));
-	 down = keyboard_check(ord("S"));
+	 var _right = keyboard_check(ord("D"));
+	 var _left = keyboard_check(ord("A"));
+	 var _up = keyboard_check(ord("W"));
+	 var _down = keyboard_check(ord("S"));
  #endregion
  
  #region Movimentação
-	 var horizontal = right - left;
-	 var vertical = down - up;
+	 var _horizontal = _right - _left;
+	 var _vertical = _down - _up;
+	 var _velX = 0;
+	 var _velY = 0;
  
-	 if(horizontal != 0 or vertical !=0){
-		 var dir_ = point_direction(0, 0, horizontal, vertical);
-		 vel_x = lengthdir_x(spd, dir_);
-		 vel_y = lengthdir_y(spd, dir_);
-	 }
-	 else{
-		 vel_x = 0;
-		 vel_y = 0;
+	 if(_horizontal != 0 or _vertical !=0){
+		 var _dir = point_direction(0, 0, _horizontal, _vertical);
+		 _velX = lengthdir_x(spd, _dir);
+		 _velY = lengthdir_y(spd, _dir);
 	 }
  
-	 x += vel_x;
-	 y += vel_y;
+	 x += _velX;
+	 y += _velY;
  #endregion
