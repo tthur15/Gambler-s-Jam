@@ -1,1 +1,2 @@
-hp = maxHp
+ flash = 0;
+ hp = maxHp
