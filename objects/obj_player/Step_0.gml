@@ -31,3 +31,7 @@
 		 image_xscale = sign(_horizontal);
 	 }
  #endregion
+ 
+ if(invencivel >0) invencivel -=1;
+ 
+ if(hp<=0) room_restart();
