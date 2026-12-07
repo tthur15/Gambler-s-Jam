@@ -28,9 +28,11 @@
   "resources":[
     {"id":{"name":"obj_crank","path":"objects/obj_crank/obj_crank.yy",},},
     {"id":{"name":"obj_Enemy","path":"objects/obj_Enemy/obj_Enemy.yy",},},
+    {"id":{"name":"obj_EnemyBullet","path":"objects/obj_EnemyBullet/obj_EnemyBullet.yy",},},
     {"id":{"name":"obj_mao","path":"objects/obj_mao/obj_mao.yy",},},
     {"id":{"name":"obj_MeleeEnemy","path":"objects/obj_MeleeEnemy/obj_MeleeEnemy.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_RangedEnemy","path":"objects/obj_RangedEnemy/obj_RangedEnemy.yy",},},
     {"id":{"name":"obj_tiro","path":"objects/obj_tiro/obj_tiro.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
