@@ -14,6 +14,8 @@ if _hovering {
 
 if (_dragging) {
 	_ang = point_direction(x,y,mouse_x,mouse_y)
+} else {
+	_ang = lerp(_ang,90,.1)
 }
 
 _ballX = x + lengthdir_x(90,_ang)
