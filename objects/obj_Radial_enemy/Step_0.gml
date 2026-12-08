@@ -7,7 +7,7 @@ if(can_shoot){
 		
 		var _bullet = instance_create_layer(x, y, "Instances", obj_EnemyBullet,{
 			direction: angulo_,
-			speed: 2,
+			speed: 3,
 			image_angle: angulo_,
 			image_xscale: 1.8,
 			image_yscale: 1.8
