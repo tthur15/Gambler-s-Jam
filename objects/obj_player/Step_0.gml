@@ -17,8 +17,7 @@
 		 _velY = lengthdir_y(spd, _dir);
 	 }
  
-	 x += _velX;
-	 y += _velY;
+	 move_and_collide(_velX, _velY, obj_wall);
 	 
 	 if(_vertical > 0){
 		 image_index = 0;
