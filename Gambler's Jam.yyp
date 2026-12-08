@@ -39,6 +39,7 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"id":{"name":"gameStart","path":"scripts/gameStart/gameStart.yy",},},
+    {"id":{"name":"spawnWave","path":"scripts/spawnWave/spawnWave.yy",},},
     {"id":{"name":"spr_Bg","path":"sprites/spr_Bg/spr_Bg.yy",},},
     {"id":{"name":"spr_crank_ball","path":"sprites/spr_crank_ball/spr_crank_ball.yy",},},
     {"id":{"name":"spr_crank_lever","path":"sprites/spr_crank_lever/spr_crank_lever.yy",},},
