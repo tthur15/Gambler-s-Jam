@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"Crank",
-    "path":"folders/Sprites/Crank.yy",
+    "path":"folders/Sprites/Menu/Crank.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

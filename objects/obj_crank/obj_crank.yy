@@ -10,8 +10,8 @@
   "name":"obj_crank",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"Upgrade Menu",
+    "path":"folders/Objetos/Menu/Upgrade Menu.yy",
   },
   "parentObjectId":null,
   "persistent":false,
