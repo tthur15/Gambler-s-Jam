@@ -1,7 +1,8 @@
- // Inherit the parent event
+//Inherit the parent event
 event_inherited();
 
 var _dist = point_distance(x, y, obj_player.x, obj_player.y);
+
 if(_dist < alcance){
 	if (can_shoot) {
 		var _dir = point_direction(x, y, obj_player.x, obj_player.y)

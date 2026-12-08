@@ -1,6 +1,6 @@
 // Inherit the parent event
 event_inherited();
 
-alcance = 320;
+alcance = 400;
 
 can_shoot = true;
