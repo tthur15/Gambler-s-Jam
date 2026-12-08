@@ -15,3 +15,8 @@ if(_dist < alcance){
 		alarm[0] = cooldown * game_get_speed(gamespeed_fps)
 	}
 }
+else{
+	var _dir = point_direction(x,y,obj_player.x,obj_player.y)
+	x += lengthdir_x(vel,_dir)
+	y += lengthdir_y(vel,_dir)
+}
