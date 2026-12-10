@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_tiro",
-    "path":"sprites/spr_tiro/spr_tiro.yy",
+    "name":"spr_tiro_player",
+    "path":"sprites/spr_tiro_player/spr_tiro_player.yy",
   },
   "spriteMaskId":null,
   "visible":true,

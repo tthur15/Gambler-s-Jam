@@ -1,3 +1,3 @@
-global.tiro_triplo = false;
-global.tiro_perfurante = 2;
-global.ricochete = 2;
+global.tiro_triplo = true;
+global.tiro_perfurante = 3;
+global.ricochete = 5;

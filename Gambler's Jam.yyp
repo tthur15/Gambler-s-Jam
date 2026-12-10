@@ -55,14 +55,15 @@
     {"id":{"name":"spr_mask","path":"sprites/spr_mask/spr_mask.yy",},},
     {"id":{"name":"spr_placeholder","path":"sprites/spr_placeholder/spr_placeholder.yy",},},
     {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
-    {"id":{"name":"spr_tiro","path":"sprites/spr_tiro/spr_tiro.yy",},},
+    {"id":{"name":"spr_tiro_enemy","path":"sprites/spr_tiro_enemy/spr_tiro_enemy.yy",},},
+    {"id":{"name":"spr_tiro_player","path":"sprites/spr_tiro_player/spr_tiro_player.yy",},},
     {"id":{"name":"spr_upgrade","path":"sprites/spr_upgrade/spr_upgrade.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
