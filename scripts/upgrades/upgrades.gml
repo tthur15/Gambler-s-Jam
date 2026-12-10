@@ -1,0 +1,1 @@
+global.tiro_triplo = true;
