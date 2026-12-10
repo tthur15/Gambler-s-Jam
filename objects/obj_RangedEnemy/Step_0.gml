@@ -9,7 +9,9 @@ if(_dist < alcance){
 		var _bullet = instance_create_layer(x, y, "Instances", obj_EnemyBullet,{
 			direction: _dir,
 			speed: 4,
-			image_angle: _dir
+			image_angle: _dir,
+			image_xscale : 1.5,
+			image_yscale : 1.5
 		});
 		can_shoot = false;
 		//Cooldown is in seconds
