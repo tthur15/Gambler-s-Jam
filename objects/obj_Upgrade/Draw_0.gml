@@ -18,17 +18,16 @@ draw_self()
 gpu_set_blendmode_ext(bm_dest_alpha,bm_inv_dest_alpha)
 gpu_set_alphatestenable(true)
 
-/*
-draw_sprite(spr_upgrade,0,-150+x-obj_crank.total,y)
-draw_sprite(spr_upgrade,0,x-obj_crank.total,y)
-draw_sprite(spr_upgrade,0,150+x-obj_crank.total,y)
-*/
-
 var _crank = -obj_crank.total / 360
 
 for (var i = 0; i < UPGRADE_AMOUNT; i++) {
 	var _x = x + (_crank*UPGRADE_OFFSET) + ((i-1)*UPGRADE_OFFSET)
-    draw_sprite(spr_upgrade,0,_x,y)
+	if (i == 1-round(_crank)) {
+		draw_sprite(spr_upgrade_red,0,_x,y)
+	}
+	else {
+		draw_sprite(spr_upgrade,0,_x,y)
+	}
 }
 
 gpu_set_alphatestenable(false)

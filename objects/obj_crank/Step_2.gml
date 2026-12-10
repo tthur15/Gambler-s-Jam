@@ -26,4 +26,4 @@ _ballY = y + lengthdir_y(90,_ang)
 total += angle_difference(_ang, _lastAngle)
 _lastAngle = _ang
 
-//show_debug_message(total)
+show_debug_message(total)

@@ -63,14 +63,15 @@
     {"id":{"name":"spr_tiro_enemy","path":"sprites/spr_tiro_enemy/spr_tiro_enemy.yy",},},
     {"id":{"name":"spr_tiro_player","path":"sprites/spr_tiro_player/spr_tiro_player.yy",},},
     {"id":{"name":"spr_turret","path":"sprites/spr_turret/spr_turret.yy",},},
+    {"id":{"name":"spr_upgrade_red","path":"sprites/spr_upgrade_red/spr_upgrade_red.yy",},},
     {"id":{"name":"spr_upgrade","path":"sprites/spr_upgrade/spr_upgrade.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"DebugRoom","path":"rooms/DebugRoom/DebugRoom.yy",},},
-    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
