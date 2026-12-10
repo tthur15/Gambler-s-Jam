@@ -41,6 +41,7 @@
     {"id":{"name":"obj_Upgrade","path":"objects/obj_Upgrade/obj_Upgrade.yy",},},
     {"id":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},},
     {"id":{"name":"obj_wave_manager","path":"objects/obj_wave_manager/obj_wave_manager.yy",},},
+    {"id":{"name":"DebugRoom","path":"rooms/DebugRoom/DebugRoom.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"id":{"name":"gameStart","path":"scripts/gameStart/gameStart.yy",},},
@@ -61,6 +62,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"DebugRoom","path":"rooms/DebugRoom/DebugRoom.yy",},},
     {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
   ],
