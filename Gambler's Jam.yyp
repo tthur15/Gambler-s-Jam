@@ -22,7 +22,9 @@
     {"$GMFolder":"","%Name":"Crank","folderPath":"folders/Sprites/Menu/Crank.yy","name":"Crank","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
-  "IncludedFiles":[],
+  "IncludedFiles":[
+    {"$GMIncludedFile":"","%Name":"waves.json","CopyToMask":-1,"filePath":"datafiles","name":"waves.json","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+  ],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
@@ -36,7 +38,7 @@
     {"id":{"name":"obj_mao","path":"objects/obj_mao/obj_mao.yy",},},
     {"id":{"name":"obj_MeleeEnemy","path":"objects/obj_MeleeEnemy/obj_MeleeEnemy.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
-    {"id":{"name":"obj_Radial_enemy","path":"objects/obj_Radial_enemy/obj_Radial_enemy.yy",},},
+    {"id":{"name":"obj_RadialEnemy","path":"objects/obj_RadialEnemy/obj_RadialEnemy.yy",},},
     {"id":{"name":"obj_RangedEnemy","path":"objects/obj_RangedEnemy/obj_RangedEnemy.yy",},},
     {"id":{"name":"obj_tiro","path":"objects/obj_tiro/obj_tiro.yy",},},
     {"id":{"name":"obj_Upgrade","path":"objects/obj_Upgrade/obj_Upgrade.yy",},},

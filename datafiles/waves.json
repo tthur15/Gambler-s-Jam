@@ -1,0 +1,58 @@
+[
+    {
+        "wave": 1,
+        "enemies": [
+            "MeleeEnemy", 3
+        ]
+    },
+    {
+        "wave": 2,
+        "enemies": [
+            "MeleeEnemy", 5
+        ]
+    },
+    {
+        "wave": 3,
+        "enemies": [
+            "RangedEnemy", 2
+        ]
+    },
+    {
+        "wave": 4,
+        "enemies": [
+            "MeleeEnemy", 3,
+            "RangedEnemy", 2
+        ]
+    },
+    {
+        "wave": 5,
+        "enemies": [
+            "MeleeEnemy", 5,
+            "RangedEnemy", 4
+        ]
+    },
+    {
+        "wave": 6,
+        "enemies": [
+            "MeleeEnemy", 5,
+            "RangedEnemy", 4,
+            "RadialEnemy", 1
+        ]
+    },
+    {
+        "wave": 7,
+        "enemies": [
+            "MeleeEnemy", 7,
+            "RangedEnemy", 6,
+            "RadialEnemy", 2
+        ]
+    },
+    {
+        "wave": 8,
+        "enemies": [
+            "MeleeEnemy", 10,
+            "RangedEnemy", 8,
+            "RadialEnemy", 4
+        ]
+    }
+]

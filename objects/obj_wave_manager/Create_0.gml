@@ -11,4 +11,4 @@ waves[7] = [7, 6, 2];
 waves[8] = [10, 8, 4];
 
 var _dados = waves[wave_atual];
-spawnWave(_dados[0], _dados[1], _dados[2]);
+spawnWave(1);
