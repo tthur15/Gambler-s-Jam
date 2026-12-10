@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_tiro",
-    "path":"sprites/spr_tiro/spr_tiro.yy",
+    "name":"spr_tiro_enemy",
+    "path":"sprites/spr_tiro_enemy/spr_tiro_enemy.yy",
   },
   "spriteMaskId":null,
   "visible":true,
