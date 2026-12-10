@@ -8,7 +8,7 @@ if(_dist < alcance){
 		var _dir = point_direction(x, y, obj_player.x, obj_player.y)
 		var _bullet = instance_create_layer(x, y, "Instances", obj_EnemyBullet,{
 			direction: _dir,
-			speed: 6,
+			speed: 4,
 			image_angle: _dir
 		});
 		can_shoot = false;
