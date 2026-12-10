@@ -20,3 +20,10 @@ if (_dragging) {
 
 _ballX = x + lengthdir_x(90,_ang)
 _ballY = y + lengthdir_y(90,_ang)
+
+//------------------------------------------------------
+
+total += angle_difference(_ang, _lastAngle)
+_lastAngle = _ang
+
+//show_debug_message(total)
