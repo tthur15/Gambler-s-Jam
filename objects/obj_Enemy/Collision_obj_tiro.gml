@@ -4,7 +4,7 @@ if(!array_contains(other.inimigos_atingidos, id)){
 	
 	array_push(other.inimigos_atingidos, id);
 	
-	if(!global.tiro_perfurante){
+	if(array_length(other.inimigos_atingidos) >= global.tiro_perfurante){
 		instance_destroy(other);
 	}
 }
