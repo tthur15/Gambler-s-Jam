@@ -37,8 +37,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_player",
-    "path":"sprites/spr_player/spr_player.yy",
+    "name":"spr_ranged_enemy",
+    "path":"sprites/spr_ranged_enemy/spr_ranged_enemy.yy",
   },
   "spriteMaskId":null,
   "visible":true,
