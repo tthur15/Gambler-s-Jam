@@ -24,4 +24,6 @@ _lastAngle = total
 _ballX = x + lengthdir_x(90,total+90)
 _ballY = y + lengthdir_y(90,total+90)
 
-show_debug_message(total)
+//show_debug_message(total)
+var _selected = round(total/360) + 1
+show_debug_message(_selected)
