@@ -1,5 +1,4 @@
-_lastAngle = 90
-_ang = 90
+_lastAngle = 0
 total = 0
 _dragging = false
 _ballX = x
