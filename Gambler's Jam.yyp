@@ -55,6 +55,7 @@
     {"id":{"name":"spr_crank_ball","path":"sprites/spr_crank_ball/spr_crank_ball.yy",},},
     {"id":{"name":"spr_crank_lever","path":"sprites/spr_crank_lever/spr_crank_lever.yy",},},
     {"id":{"name":"spr_crank","path":"sprites/spr_crank/spr_crank.yy",},},
+    {"id":{"name":"spr_energy","path":"sprites/spr_energy/spr_energy.yy",},},
     {"id":{"name":"spr_gui","path":"sprites/spr_gui/spr_gui.yy",},},
     {"id":{"name":"spr_mao","path":"sprites/spr_mao/spr_mao.yy",},},
     {"id":{"name":"spr_mask","path":"sprites/spr_mask/spr_mask.yy",},},
@@ -69,8 +70,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"roomId":{"name":"DebugRoom","path":"rooms/DebugRoom/DebugRoom.yy",},},
   ],
   "templateType":"game",

@@ -1,0 +1,2 @@
+///@desc Cooldown
+canShoot = true

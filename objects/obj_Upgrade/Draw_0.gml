@@ -13,7 +13,6 @@ draw_self()
 	gpu_set_colourwriteenable(true,true,true,true)
 #endregion
 
-
 //Draw the sprite
 gpu_set_blendmode_ext(bm_dest_alpha,bm_inv_dest_alpha)
 gpu_set_alphatestenable(true)

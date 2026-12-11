@@ -1,6 +1,5 @@
-if(mouse_check_button_pressed(mb_left)){
+if(mouse_check_button(mb_left) && canShoot){
 	var _tiro = instance_create_layer(x, y, "Instances", obj_tiro);
-	
 	var _dir = point_direction(x, y, mouse_x, mouse_y);
 	
 	_tiro.direction = _dir;
@@ -18,4 +17,6 @@ if(mouse_check_button_pressed(mb_left)){
 		_tiro_right.speed = 6;
 		_tiro_right.image_angle = _dir + 15;
 	}
+	canShoot = false
+	alarm[0] = max(1, game_get_speed(gamespeed_fps) / (3*global.atkSpd))
 }
