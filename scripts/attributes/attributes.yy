@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"upgrades",
+  "%Name":"attributes",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"upgrades",
+  "name":"attributes",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",
